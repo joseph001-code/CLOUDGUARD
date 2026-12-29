@@ -1,0 +1,17 @@
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.tfstate
+*.tfstate.*
+.aws/
+kubeconfig
+secrets/
+
+# Logs and temporary files
+*.log
+*.tmp
+__pycache__/
+node_modules/
